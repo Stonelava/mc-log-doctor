@@ -1,0 +1,28 @@
+[12:00:01 INFO]: Starting minecraft server version 1.20.4
+[12:00:01 INFO]: This server is running Paper version git-Paper-496 (MC: 1.20.4) (Implementing API version 1.20.4-R0.1-SNAPSHOT)
+[12:00:05 ERROR]: [ModernPluginLoadingStrategy] Could not load 'plugins/BrokenPlugin-1.0.jar' in folder 'plugins'
+org.bukkit.plugin.UnknownDependencyException: Unknown dependency Vault. Please download and install Vault to run this plugin.
+	at io.papermc.paper.plugin.provider.entrypoint.DependencyContextHolder.validateDependency(DependencyContextHolder.java:50) ~[paper-1.20.4.jar:git-Paper-496]
+[12:00:08 ERROR]: Error occurred while enabling Shopkeep v2.1.0 (Is it up to date?)
+java.lang.NullPointerException: Cannot invoke "ConfigurationSection.getKeys(boolean)" because "section" is null
+	at com.example.shopkeep.ShopManager.load(ShopManager.java:42) ~[Shopkeep-2.1.0.jar:?]
+	at com.example.shopkeep.Shopkeep.onEnable(Shopkeep.java:18) ~[Shopkeep-2.1.0.jar:?]
+[12:00:09 INFO]: Done (4.2s)! For help, type "help"
+[12:10:00 WARN]: Can't keep up! Is the server overloaded? Running 2500ms or 50 ticks behind
+[12:10:30 WARN]: Can't keep up! Is the server overloaded? Running 5123ms or 102 ticks behind
+[12:20:00 ERROR]: Could not pass event PlayerJoinEvent to ChatPlus v1.4
+java.lang.IllegalStateException: Cannot read database
+	at com.chatplus.Db.read(Db.java:10) ~[ChatPlus-1.4.jar:?]
+Caused by: java.sql.SQLException: no such table: players
+	at org.sqlite.core.DB.newSQLException(DB.java:1) ~[sqlite-jdbc.jar:?]
+[12:21:00 ERROR]: Could not pass event PlayerJoinEvent to ChatPlus v1.4
+java.lang.IllegalStateException: Cannot read database
+	at com.chatplus.Db.read(Db.java:10) ~[ChatPlus-1.4.jar:?]
+Caused by: java.sql.SQLException: no such table: players
+	at org.sqlite.core.DB.newSQLException(DB.java:1) ~[sqlite-jdbc.jar:?]
+[12:30:01 WARN]: Player Steve moved too quickly! 10.5,0.0,3.2
+[12:30:02 WARN]: Player Alex moved too quickly! 11.5,0.0,4.2
+[12:30:03 WARN]: Player Sam moved too quickly! 12.5,0.0,5.2
+[12:30:04 WARN]: Player Kim moved too quickly! 13.5,0.0,6.2
+[12:30:05 WARN]: Player Lee moved too quickly! 14.5,0.0,7.2
+[12:31:00 INFO]: Steve joined the game
