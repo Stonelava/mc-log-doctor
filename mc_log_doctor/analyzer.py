@@ -229,9 +229,8 @@ def analyze(lines: Iterable[str], min_repeat: int = 5) -> Report:
             title = cls + (" in " + plugin if plugin else "")
             severity = "error" if entry.level in ("ERROR", "FATAL") else "warning"
             _record(table, "exc:" + title, entry,
-                    lambda: Finding(severity, title,
-                                    "Full stack trace starts at log line {}.".format(entry.line_no),
-                                    plugin=plugin, detail=detail, kind="exception"))
+                    lambda: Finding(severity, title, plugin=plugin,
+                                    detail=detail, kind="exception"))
             continue
 
         if entry.level == "WARN":
