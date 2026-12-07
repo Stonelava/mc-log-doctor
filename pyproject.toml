@@ -5,9 +5,9 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "mc-log-doctor"
 version = "0.1.0"
-description = "Paste in a Minecraft server log and find out which plugin is broken and why."
+description = "Turn a Minecraft server log into a short, actionable report: plugin errors, lag, and common startup failures."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Stonelava" }]
 keywords = ["minecraft", "paper", "spigot", "bukkit", "logs", "server", "debugging"]
