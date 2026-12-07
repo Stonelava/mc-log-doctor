@@ -32,8 +32,14 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="mc-log-doctor",
         description="Summarize a Minecraft server log: plugin errors, lag, and common startup failures.")
-    parser.add_argument("logs", nargs="+", metavar="LOG",
+    parser.add_argument("logs", nargs="*", metavar="LOG",
                         help="log file(s) to read, in order; .gz is supported; '-' reads stdin")
+    parser.add_argument("--serve", action="store_true",
+                        help="open a small web page on this computer instead of printing a report")
+    parser.add_argument("--port", type=int, default=8765,
+                        help="port for --serve (default: 8765)")
+    parser.add_argument("--no-browser", action="store_true",
+                        help="with --serve, don't open the browser automatically")
     parser.add_argument("-f", "--format", choices=sorted(FORMATS), default="text",
                         help="output format (default: text)")
     parser.add_argument("-n", "--top", type=int, default=10,
@@ -47,7 +53,13 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: Optional[List[str]] = None) -> int:
-    args = build_parser().parse_args(argv)
+    parser = build_parser()
+    args = parser.parse_args(argv)
+    if args.serve:
+        from .web import serve
+        return serve(args.port, open_browser=not args.no_browser)
+    if not args.logs:
+        parser.error("give at least one log file, or use --serve")
     try:
         report = analyze(_all_lines(args.logs), min_repeat=args.min_repeat)
     except OSError as exc:
