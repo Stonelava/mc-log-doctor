@@ -6,7 +6,7 @@ When a server crashes or a plugin won't load, the cause is usually one stack tra
 
 ## Try it
 
-You need Python 3.9 or newer, and nothing else.
+You need Python 3.10 or newer, and nothing else.
 
 ```
 pip install git+https://github.com/Stonelava/mc-log-doctor
