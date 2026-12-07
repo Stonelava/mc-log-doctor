@@ -1,4 +1,4 @@
-"""mc-log-doctor: turn a Minecraft server log into a short, actionable report."""
+"""mc-log-doctor: find out what's broken from a Minecraft server log."""
 
 __version__ = "0.1.0"
 
