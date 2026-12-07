@@ -1,0 +1,7 @@
+[07Dec2026 09:00:00.101] [main/INFO] [net.minecraft.server.Main/]: Environment: authHost='https://authserver.mojang.com'
+[07Dec2026 09:00:02.500] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Starting minecraft server version 1.20.1
+[07Dec2026 09:00:03.000] [Server thread/ERROR] [net.minecraft.server.dedicated.DedicatedServer/]: Failed to bind to port
+java.net.BindException: Address already in use: bind
+	at sun.nio.ch.Net.bind0(Native Method) ~[?:?]
+[07Dec2026 09:00:03.100] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Stopping server
+[09:05:00] [Server thread/INFO]: Mixed style line still parses
