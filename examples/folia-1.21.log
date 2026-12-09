@@ -1,0 +1,36 @@
+[09:30:01] [ServerMain/INFO]: [bootstrap] Loading Folia 1.21.11-3-ver/1.21.11@eee7128 (2025-12-21T23:35:28Z) for Minecraft 1.21.11
+[09:30:05] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[09:30:06] [Server thread/INFO]: This server is running Folia version 1.21.11-3-ver/1.21.11@eee7128 (2025-12-21T23:35:28Z) (Implementing API version 1.21.11-R0.1-SNAPSHOT)
+[09:30:07] [Server thread/INFO]: [TickRegions] Initialised EDF Folia scheduler with initial 4 target thread(s)
+[09:30:08] [Server thread/INFO]: [KitPvPCore] Enabling KitPvPCore v4.1.0
+[09:30:08] [Server thread/ERROR]: Error occurred while enabling KitPvPCore v4.1.0 (Is it up to date?)
+java.lang.UnsupportedOperationException: null
+	at org.bukkit.craftbukkit.scheduler.CraftScheduler.runTaskTimer(CraftScheduler.java:180) ~[folia-1.21.11.jar:1.21.11-3-eee7128]
+	at dev.kitpvp.KitPvPCore.startTimers(KitPvPCore.java:97) ~[KitPvPCore-4.1.0.jar:?]
+	at dev.kitpvp.KitPvPCore.onEnable(KitPvPCore.java:44) ~[KitPvPCore-4.1.0.jar:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:288) ~[folia-api-1.21.11-R0.1-SNAPSHOT.jar:?]
+[09:30:08] [Server thread/INFO]: [KitPvPCore] Disabling KitPvPCore v4.1.0
+[09:30:12] [Server thread/INFO]: Done (6.120s)! For help, type "help"
+[11:12:40] [Region Scheduler Thread #3/ERROR]: [io.papermc.paper.threadedregions.TickRegionScheduler] Region #15 centered at chunk [11, 11] in world 'world' failed to tick:
+java.lang.NullPointerException: Cannot invoke "org.bukkit.Location.getWorld()" because "spawn" is null
+	at dev.arenaduels.arena.ArenaTicker.tick(ArenaTicker.java:61) ~[ArenaDuels-1.6.0.jar:?]
+	at io.papermc.paper.threadedregions.scheduler.FoliaRegionScheduler.tick(FoliaRegionScheduler.java:139) ~[folia-1.21.11.jar:1.21.11-3-eee7128]
+	at io.papermc.paper.threadedregions.TickRegions$ConcreteRegionData.tick(TickRegions.java:290) ~[folia-1.21.11.jar:1.21.11-3-eee7128]
+	at io.papermc.paper.threadedregions.TickRegionScheduler$RegionScheduleHandle.runTick(TickRegionScheduler.java:401) ~[folia-1.21.11.jar:1.21.11-3-eee7128]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[11:12:41] [Region Scheduler Thread #3/ERROR]: [io.papermc.paper.threadedregions.TickRegionScheduler] Region #15 centered at chunk [11, 11] in world 'world' failed to tick:
+java.lang.NullPointerException: Cannot invoke "org.bukkit.Location.getWorld()" because "spawn" is null
+	at dev.arenaduels.arena.ArenaTicker.tick(ArenaTicker.java:61) ~[ArenaDuels-1.6.0.jar:?]
+	at io.papermc.paper.threadedregions.scheduler.FoliaRegionScheduler.tick(FoliaRegionScheduler.java:139) ~[folia-1.21.11.jar:1.21.11-3-eee7128]
+	at io.papermc.paper.threadedregions.TickRegions$ConcreteRegionData.tick(TickRegions.java:290) ~[folia-1.21.11.jar:1.21.11-3-eee7128]
+	at io.papermc.paper.threadedregions.TickRegionScheduler$RegionScheduleHandle.runTick(TickRegionScheduler.java:401) ~[folia-1.21.11.jar:1.21.11-3-eee7128]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[11:20:03] [Management server IO #1/ERROR]: Error while dispatching rpc method minecraft:server/status
+java.lang.UnsupportedOperationException: null
+	at net.minecraft.server.MinecraftServer.submit(MinecraftServer.java:390) ~[folia-1.21.11.jar:1.21.11-3-eee7128]
+	at net.minecraft.server.jsonrpc.internalapi.MinecraftApi.submit(MinecraftApi.java:43) ~[folia-1.21.11.jar:1.21.11-3-eee7128]
+	at net.minecraft.server.jsonrpc.Connection.channelRead0(Connection.java:106) ~[folia-1.21.11.jar:1.21.11-3-eee7128]
+	at io.netty.channel.SimpleChannelInboundHandler.channelRead(SimpleChannelInboundHandler.java:99) ~[netty-transport-4.2.7.Final.jar:4.2.7.Final]
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107) ~[netty-codec-4.1.118.Final.jar:4.1.118.Final]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[11:30:00] [Folia Region Scheduler Thread #0/INFO]: Stopping the server

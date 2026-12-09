@@ -1,0 +1,113 @@
+[14:02:11] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.5+11-LTS; Eclipse Adoptium Temurin-21.0.5+11) on Linux 6.8.0-49-generic (amd64)
+[14:02:11] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.4-232-ver/1.21.4@12e8a40 (2025-04-02T10:00:00Z) for Minecraft 1.21.4
+[14:02:13] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[14:02:13] [ServerMain/ERROR]: [ModernPluginLoadingStrategy] Could not load 'plugins/.paper-remapped/SkyShops-3.2.0.jar' in 'plugins/.paper-remapped'
+org.bukkit.plugin.UnknownDependencyException: Unknown/missing dependency plugins: [Vault, ProtocolLib]. Please download and install these plugins to run 'SkyShops'.
+	at io.papermc.paper.plugin.entrypoint.strategy.modern.ModernPluginLoadingStrategy.loadProviders(ModernPluginLoadingStrategy.java:82) ~[paper-1.21.4.jar:1.21.4-232-12e8a40]
+	at io.papermc.paper.plugin.storage.SimpleProviderStorage.enter(SimpleProviderStorage.java:38) ~[paper-1.21.4.jar:1.21.4-232-12e8a40]
+	at io.papermc.paper.plugin.entrypoint.LaunchEntryPointHandler.enter(LaunchEntryPointHandler.java:36) ~[paper-1.21.4.jar:1.21.4-232-12e8a40]
+	at org.bukkit.craftbukkit.CraftServer.loadPlugins(CraftServer.java:536) ~[paper-1.21.4.jar:1.21.4-232-12e8a40]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:224) ~[paper-1.21.4.jar:1.21.4-232-12e8a40]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1164) ~[paper-1.21.4.jar:1.21.4-232-12e8a40]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[14:02:13] [ServerMain/ERROR]: [ModernPluginLoadingStrategy] Could not load 'plugins/.paper-remapped/ClanWars-2.4.1.jar' in 'plugins/.paper-remapped'
+org.bukkit.plugin.InvalidPluginException: java.lang.UnsupportedClassVersionError: dev/clanwars/ClanWarsPlugin has been compiled by a more recent version of the Java Runtime (class file version 68.0), this version of the Java Runtime only recognizes class file versions up to 65.0
+	at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:157) ~[paper-api-1.21.4-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.provider.type.spigot.SpigotPluginProvider.createInstance(SpigotPluginProvider.java:123) ~[paper-1.21.4.jar:1.21.4-232-12e8a40]
+	at io.papermc.paper.plugin.entrypoint.strategy.modern.ModernPluginLoadingStrategy.loadProviders(ModernPluginLoadingStrategy.java:116) ~[paper-1.21.4.jar:1.21.4-232-12e8a40]
+Caused by: java.lang.UnsupportedClassVersionError: dev/clanwars/ClanWarsPlugin has been compiled by a more recent version of the Java Runtime (class file version 68.0), this version of the Java Runtime only recognizes class file versions up to 65.0
+	at java.base/java.lang.ClassLoader.defineClass1(Native Method) ~[?:?]
+	at java.base/java.lang.ClassLoader.defineClass(ClassLoader.java:1027) ~[?:?]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:241) ~[paper-api-1.21.4-R0.1-SNAPSHOT.jar:?]
+	... 9 more
+[14:02:15] [Server thread/INFO]: Starting minecraft server version 1.21.4
+[14:02:15] [Server thread/INFO]: Loading properties
+[14:02:16] [Server thread/INFO]: This server is running Paper version 1.21.4-232-ver/1.21.4@12e8a40 (2025-04-02T10:00:00Z) (Implementing API version 1.21.4-R0.1-SNAPSHOT)
+[14:02:17] [Server thread/INFO]: [ServerTools] Loading server plugin ServerTools v1.8.0
+[14:02:17] [Server thread/INFO]: [LegacyHolograms] Loading server plugin LegacyHolograms v2.0.3
+[14:02:20] [Server thread/INFO]: [LegacyHolograms] Enabling LegacyHolograms v2.0.3
+[14:02:20] [Server thread/ERROR]: Error occurred while enabling LegacyHolograms v2.0.3 (Is it up to date?)
+java.lang.NoClassDefFoundError: org/bukkit/craftbukkit/v1_20_R3/entity/CraftPlayer
+	at dev.legacyholo.nms.NmsAdapter.<init>(NmsAdapter.java:31) ~[LegacyHolograms-2.0.3.jar:?]
+	at dev.legacyholo.LegacyHolograms.onEnable(LegacyHolograms.java:58) ~[LegacyHolograms-2.0.3.jar:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:288) ~[paper-api-1.21.4-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:202) ~[paper-1.21.4.jar:1.21.4-232-12e8a40]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:643) ~[paper-1.21.4.jar:1.21.4-232-12e8a40]
+Caused by: java.lang.ClassNotFoundException: org.bukkit.craftbukkit.v1_20_R3.entity.CraftPlayer
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:197) ~[paper-api-1.21.4-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:164) ~[paper-api-1.21.4-R0.1-SNAPSHOT.jar:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[?:?]
+	... 12 more
+[14:02:20] [Server thread/INFO]: [LegacyHolograms] Disabling LegacyHolograms v2.0.3
+[14:02:21] [Server thread/INFO]: [ServerTools] Enabling ServerTools v1.8.0
+[14:02:25] [Server thread/INFO]: Done (11.204s)! For help, type "help"
+[14:15:02] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to ServerTools v1.8.0
+java.lang.IllegalArgumentException: No enum constant org.bukkit.Material.GRASS
+	at java.base/java.lang.Enum.valueOf(Enum.java:293) ~[?:?]
+	at org.bukkit.Material.valueOf(Material.java:1) ~[paper-api-1.21.4-R0.1-SNAPSHOT.jar:?]
+	at dev.servertools.listeners.InteractListener.onInteract(InteractListener.java:44) ~[ServerTools-1.8.0.jar:?]
+	at com.destroystokyo.paper.event.executor.asm.generated.GeneratedEventExecutor42.execute(Unknown Source) ~[?:?]
+	at org.bukkit.plugin.EventExecutor$2.execute(EventExecutor.java:77) ~[paper-api-1.21.4-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.4.jar:1.21.4-232-12e8a40]
+[14:15:09] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to ServerTools v1.8.0
+java.lang.IllegalArgumentException: No enum constant org.bukkit.Material.GRASS
+	at java.base/java.lang.Enum.valueOf(Enum.java:293) ~[?:?]
+	at org.bukkit.Material.valueOf(Material.java:1) ~[paper-api-1.21.4-R0.1-SNAPSHOT.jar:?]
+	at dev.servertools.listeners.InteractListener.onInteract(InteractListener.java:44) ~[ServerTools-1.8.0.jar:?]
+	at com.destroystokyo.paper.event.executor.asm.generated.GeneratedEventExecutor42.execute(Unknown Source) ~[?:?]
+	at org.bukkit.plugin.EventExecutor$2.execute(EventExecutor.java:77) ~[paper-api-1.21.4-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.4.jar:1.21.4-232-12e8a40]
+[14:16:40] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to ServerTools v1.8.0
+java.lang.IllegalArgumentException: No enum constant org.bukkit.Material.GRASS
+	at java.base/java.lang.Enum.valueOf(Enum.java:293) ~[?:?]
+	at org.bukkit.Material.valueOf(Material.java:1) ~[paper-api-1.21.4-R0.1-SNAPSHOT.jar:?]
+	at dev.servertools.listeners.InteractListener.onInteract(InteractListener.java:44) ~[ServerTools-1.8.0.jar:?]
+	at com.destroystokyo.paper.event.executor.asm.generated.GeneratedEventExecutor42.execute(Unknown Source) ~[?:?]
+	at org.bukkit.plugin.EventExecutor$2.execute(EventExecutor.java:77) ~[paper-api-1.21.4-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.4.jar:1.21.4-232-12e8a40]
+[14:20:31] [Server thread/ERROR]: Command exception: /st reload
+org.bukkit.command.CommandException: Unhandled exception executing command 'st' in plugin ServerTools v1.8.0
+	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:47) ~[paper-api-1.21.4-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.command.brigadier.bukkit.BukkitCommandNode$BukkitBrigCommand.run(BukkitCommandNode.java:91) ~[paper-1.21.4.jar:1.21.4-232-12e8a40]
+	at net.minecraft.commands.Commands.performCommand(Commands.java:333) ~[paper-1.21.4.jar:1.21.4-232-12e8a40]
+Caused by: java.lang.IllegalStateException: config.yml is missing the 'storage' section
+	at dev.servertools.config.Settings.load(Settings.java:52) ~[ServerTools-1.8.0.jar:?]
+	at dev.servertools.commands.ReloadCommand.onCommand(ReloadCommand.java:19) ~[ServerTools-1.8.0.jar:?]
+	at org.bukkit.command.PluginCommand.execute(PluginCommand.java:45) ~[paper-api-1.21.4-R0.1-SNAPSHOT.jar:?]
+	... 22 more
+[15:38:40] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2150ms or 43 ticks behind
+[15:39:02] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3870ms or 77 ticks behind
+[15:40:12] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 1.21.4-232-12e8a40 (MC: 1.21.4) ---
+[15:40:12] [Paper Watchdog Thread/ERROR]: The server has not responded for 10 seconds! Creating thread dump
+[15:40:12] [Paper Watchdog Thread/ERROR]: ------------------------------
+[15:40:12] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
+[15:40:12] [Paper Watchdog Thread/ERROR]: ------------------------------
+[15:40:12] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
+[15:40:12] [Paper Watchdog Thread/ERROR]: 	PID: 42 | Suspended: false | Native: true | State: RUNNABLE
+[15:40:12] [Paper Watchdog Thread/ERROR]: 	Stack:
+[15:40:12] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.5/sun.nio.ch.Net.poll(Native Method)
+[15:40:12] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.5/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+[15:40:12] [Paper Watchdog Thread/ERROR]: 		WarpPads-1.3.2.jar//dev.warppads.storage.MySqlStorage.loadWarps(MySqlStorage.java:88)
+[15:40:12] [Paper Watchdog Thread/ERROR]: 		WarpPads-1.3.2.jar//dev.warppads.listeners.JoinListener.onJoin(JoinListener.java:27)
+[15:40:12] [Paper Watchdog Thread/ERROR]: 		com.destroystokyo.paper.event.executor.asm.generated.GeneratedEventExecutor17.execute(Unknown Source)
+[15:40:12] [Paper Watchdog Thread/ERROR]: 		org.bukkit.plugin.EventExecutor$2.execute(EventExecutor.java:77)
+[15:40:12] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1616)
+[15:40:12] [Paper Watchdog Thread/ERROR]: ------------------------------
+[15:40:17] [Paper Watchdog Thread/ERROR]: --- DO NOT REPORT THIS TO PAPER - THIS IS NOT A BUG OR A CRASH  - 1.21.4-232-12e8a40 (MC: 1.21.4) ---
+[15:40:17] [Paper Watchdog Thread/ERROR]: The server has not responded for 15 seconds! Creating thread dump
+[15:40:17] [Paper Watchdog Thread/ERROR]: ------------------------------
+[15:40:17] [Paper Watchdog Thread/ERROR]: Server thread dump (Look for plugins here before reporting to Paper!):
+[15:40:17] [Paper Watchdog Thread/ERROR]: ------------------------------
+[15:40:17] [Paper Watchdog Thread/ERROR]: Current Thread: Server thread
+[15:40:17] [Paper Watchdog Thread/ERROR]: 	PID: 42 | Suspended: false | Native: true | State: RUNNABLE
+[15:40:17] [Paper Watchdog Thread/ERROR]: 	Stack:
+[15:40:17] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.5/sun.nio.ch.Net.poll(Native Method)
+[15:40:17] [Paper Watchdog Thread/ERROR]: 		java.base@21.0.5/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+[15:40:17] [Paper Watchdog Thread/ERROR]: 		WarpPads-1.3.2.jar//dev.warppads.storage.MySqlStorage.loadWarps(MySqlStorage.java:88)
+[15:40:17] [Paper Watchdog Thread/ERROR]: 		WarpPads-1.3.2.jar//dev.warppads.listeners.JoinListener.onJoin(JoinListener.java:27)
+[15:40:17] [Paper Watchdog Thread/ERROR]: 		com.destroystokyo.paper.event.executor.asm.generated.GeneratedEventExecutor17.execute(Unknown Source)
+[15:40:17] [Paper Watchdog Thread/ERROR]: 		org.bukkit.plugin.EventExecutor$2.execute(EventExecutor.java:77)
+[15:40:17] [Paper Watchdog Thread/ERROR]: 		net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1616)
+[15:40:17] [Paper Watchdog Thread/ERROR]: ------------------------------
+[15:40:21] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 16234ms or 324 ticks behind
+[15:41:00] [Server thread/INFO]: Server empty for 60 seconds, pausing

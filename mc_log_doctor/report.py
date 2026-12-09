@@ -30,6 +30,11 @@ def _where(finding) -> str:
     return where
 
 
+def _show_plugin(finding) -> bool:
+    """Name the plugin unless the title already does."""
+    return bool(finding.plugin) and finding.plugin not in finding.title
+
+
 def format_text(report: Report, top: int = 10) -> str:
     out = ["mc-log-doctor report"] + _summary(report) + [""]
     if not report.findings:
@@ -41,10 +46,12 @@ def format_text(report: Report, top: int = 10) -> str:
         if f.kind != "lag":
             head += "  (x{}, {})".format(f.count, _where(f))
         out.append(head)
+        if _show_plugin(f):
+            out.append("    plugin: " + f.plugin)
         if f.detail:
-            out.append("    cause: " + f.detail)
+            out.append("    cause:  " + f.detail)
         if f.advice:
-            out.append("    fix:   " + f.advice)
+            out.append("    fix:    " + f.advice)
         out.append("")
     hidden = len(report.findings) - len(shown)
     if hidden > 0:
@@ -62,6 +69,8 @@ def format_markdown(report: Report, top: int = 10) -> str:
     for f in report.findings[:top]:
         suffix = "" if f.kind == "lag" else " (x{}, {})".format(f.count, _where(f))
         out.append("## {}: {}{}".format(_TAG.get(f.severity, f.severity), f.title, suffix))
+        if _show_plugin(f):
+            out.append("- **Plugin:** " + f.plugin)
         if f.detail:
             out.append("- **Cause:** `{}`".format(f.detail))
         if f.advice:

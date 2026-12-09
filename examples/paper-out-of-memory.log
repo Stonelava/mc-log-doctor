@@ -1,0 +1,16 @@
+[20:10:00 INFO]: Starting minecraft server version 1.20.4
+[20:10:01 INFO]: This server is running Paper version git-Paper-496 (MC: 1.20.4) (Implementing API version 1.20.4-R0.1-SNAPSHOT) (Git: 7ac24a1)
+[20:10:06 INFO]: [MobStackerX] Enabling MobStackerX v1.0.4
+[20:10:09 INFO]: Done (9.002s)! For help, type "help"
+[20:40:15 WARN]: Can't keep up! Is the server overloaded? Running 2240ms or 44 ticks behind
+[20:40:52 WARN]: Can't keep up! Is the server overloaded? Running 8410ms or 168 ticks behind
+[20:41:30 ERROR]: Encountered an unexpected exception
+java.lang.OutOfMemoryError: Java heap space
+	at java.base/java.util.Arrays.copyOf(Arrays.java:3541) ~[?:?]
+	at java.base/java.util.ArrayList.grow(ArrayList.java:237) ~[?:?]
+	at dev.mobstacker.StackCache.snapshot(StackCache.java:77) ~[MobStackerX-1.0.4.jar:?]
+	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1755) ~[paper-1.20.4.jar:git-Paper-496]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1303) ~[paper-1.20.4.jar:git-Paper-496]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[20:41:31 ERROR]: This crash report has been saved to: /home/container/crash-reports/crash-2026-12-08_20.41.30-server.txt
+[20:41:31 INFO]: Stopping server

@@ -1,0 +1,85 @@
+[10:00:00 INFO]: Starting minecraft server version 1.20.4
+[10:00:00 INFO]: Loading properties
+[10:00:01 INFO]: This server is running CraftBukkit version 4033-Spigot-5ee5d6f-a1d9ef3 (MC: 1.20.4) (Implementing API version 1.20.4-R0.1-SNAPSHOT)
+[10:00:03 ERROR]: Could not load 'plugins\ArenaBrawl-5.0.0.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidPluginException: Unsupported API version 1.21
+	at org.bukkit.craftbukkit.v1_20_R3.util.CraftMagicNumbers.checkSupported(CraftMagicNumbers.java:383) ~[spigot-1.20.4-R0.1-SNAPSHOT.jar:4033-Spigot-5ee5d6f-a1d9ef3]
+	at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:150) ~[spigot-api-1.20.4-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugin(SimplePluginManager.java:410) ~[spigot-api-1.20.4-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:318) ~[spigot-api-1.20.4-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.v1_20_R3.CraftServer.loadPlugins(CraftServer.java:439) ~[spigot-1.20.4-R0.1-SNAPSHOT.jar:4033-Spigot-5ee5d6f-a1d9ef3]
+	at java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[10:00:03 ERROR]: Could not load 'plugins\EconomyBridge-1.1.jar' in folder 'plugins'
+org.bukkit.plugin.UnknownDependencyException: Unknown/missing dependency plugins: [Vault]. Please download and install these plugins to run 'EconomyBridge'.
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:296) ~[spigot-api-1.20.4-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.v1_20_R3.CraftServer.loadPlugins(CraftServer.java:439) ~[spigot-1.20.4-R0.1-SNAPSHOT.jar:4033-Spigot-5ee5d6f-a1d9ef3]
+	at java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[10:00:04 INFO]: [ChatGuard] Loading ChatGuard v2.2
+[10:00:06 INFO]: [ChatGuard] Enabling ChatGuard v2.2
+[10:00:09 INFO]: Done (8.913s)! For help, type "help"
+[17:05:10 WARN]: [ChatGuard] Plugin ChatGuard v2.2 generated an exception while executing task 1834
+java.util.ConcurrentModificationException: null
+	at java.util.ArrayList$Itr.checkForComodification(ArrayList.java:1095) ~[?:?]
+	at java.util.ArrayList$Itr.next(ArrayList.java:1049) ~[?:?]
+	at dev.chatguard.tasks.MuteExpiryTask.run(MuteExpiryTask.java:29) ~[ChatGuard-2.2.jar:?]
+	at org.bukkit.craftbukkit.v1_20_R3.scheduler.CraftTask.run(CraftTask.java:101) ~[spigot-1.20.4-R0.1-SNAPSHOT.jar:4033-Spigot-5ee5d6f-a1d9ef3]
+	at org.bukkit.craftbukkit.v1_20_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57) ~[spigot-1.20.4-R0.1-SNAPSHOT.jar:4033-Spigot-5ee5d6f-a1d9ef3]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[17:05:40 WARN]: [ChatGuard] Plugin ChatGuard v2.2 generated an exception while executing task 1902
+java.util.ConcurrentModificationException: null
+	at java.util.ArrayList$Itr.checkForComodification(ArrayList.java:1095) ~[?:?]
+	at java.util.ArrayList$Itr.next(ArrayList.java:1049) ~[?:?]
+	at dev.chatguard.tasks.MuteExpiryTask.run(MuteExpiryTask.java:29) ~[ChatGuard-2.2.jar:?]
+	at org.bukkit.craftbukkit.v1_20_R3.scheduler.CraftTask.run(CraftTask.java:101) ~[spigot-1.20.4-R0.1-SNAPSHOT.jar:4033-Spigot-5ee5d6f-a1d9ef3]
+	at org.bukkit.craftbukkit.v1_20_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57) ~[spigot-1.20.4-R0.1-SNAPSHOT.jar:4033-Spigot-5ee5d6f-a1d9ef3]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[17:06:10 WARN]: [ChatGuard] Plugin ChatGuard v2.2 generated an exception while executing task 1967
+java.util.ConcurrentModificationException: null
+	at java.util.ArrayList$Itr.checkForComodification(ArrayList.java:1095) ~[?:?]
+	at java.util.ArrayList$Itr.next(ArrayList.java:1049) ~[?:?]
+	at dev.chatguard.tasks.MuteExpiryTask.run(MuteExpiryTask.java:29) ~[ChatGuard-2.2.jar:?]
+	at org.bukkit.craftbukkit.v1_20_R3.scheduler.CraftTask.run(CraftTask.java:101) ~[spigot-1.20.4-R0.1-SNAPSHOT.jar:4033-Spigot-5ee5d6f-a1d9ef3]
+	at org.bukkit.craftbukkit.v1_20_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57) ~[spigot-1.20.4-R0.1-SNAPSHOT.jar:4033-Spigot-5ee5d6f-a1d9ef3]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[17:06:40 WARN]: [ChatGuard] Plugin ChatGuard v2.2 generated an exception while executing task 2031
+java.util.ConcurrentModificationException: null
+	at java.util.ArrayList$Itr.checkForComodification(ArrayList.java:1095) ~[?:?]
+	at java.util.ArrayList$Itr.next(ArrayList.java:1049) ~[?:?]
+	at dev.chatguard.tasks.MuteExpiryTask.run(MuteExpiryTask.java:29) ~[ChatGuard-2.2.jar:?]
+	at org.bukkit.craftbukkit.v1_20_R3.scheduler.CraftTask.run(CraftTask.java:101) ~[spigot-1.20.4-R0.1-SNAPSHOT.jar:4033-Spigot-5ee5d6f-a1d9ef3]
+	at org.bukkit.craftbukkit.v1_20_R3.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57) ~[spigot-1.20.4-R0.1-SNAPSHOT.jar:4033-Spigot-5ee5d6f-a1d9ef3]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[18:19:50 WARN]: Builder_01 moved too quickly! 12.3,0.0,8.1
+[18:19:52 WARN]: RedstoneFan moved too quickly! 14.0,0.2,9.7
+[18:19:53 WARN]: Builder_01 moved too quickly! 11.8,0.0,7.9
+[18:19:55 WARN]: CaveDiver7 moved too quickly! 15.2,0.0,10.4
+[18:19:57 WARN]: RedstoneFan moved too quickly! 13.1,0.1,8.8
+[18:20:01 WARN]: Can't keep up! Is the server overloaded? Running 3120ms or 62 ticks behind
+[18:20:40 WARN]: Can't keep up! Is the server overloaded? Running 7480ms or 149 ticks behind
+[18:22:45 ERROR]: ------------------------------
+[18:22:45 ERROR]: The server has stopped responding! This is (probably) not a Spigot bug.
+[18:22:45 ERROR]: If you see a plugin in the Server thread dump below, then please report it to that author
+[18:22:45 ERROR]: 	 *Especially* if it looks like HTTP or MySQL operations are occurring
+[18:22:45 ERROR]: If you see a world save or edit, then it means you did far more than your server can handle at once
+[18:22:45 ERROR]: 	 If this is the case, consider increasing timeout-time in spigot.yml but note that this will replace the crash with LARGE lag spikes
+[18:22:45 ERROR]: Be sure to include ALL relevant console errors and Minecraft crash reports
+[18:22:45 ERROR]: Spigot version: 4033-Spigot-5ee5d6f-a1d9ef3 (MC: 1.20.4)
+[18:22:45 ERROR]: ------------------------------
+[18:22:45 ERROR]: Server thread dump (Look for plugins here before reporting to Spigot!):
+[18:22:45 ERROR]: ------------------------------
+[18:22:45 ERROR]: Current Thread: Server thread
+[18:22:45 ERROR]: 	PID: 31 | Suspended: false | Native: false | State: RUNNABLE
+[18:22:45 ERROR]: 	Stack:
+[18:22:45 ERROR]: 		java.base@21.0.2/java.util.HashMap.putVal(HashMap.java:641)
+[18:22:45 ERROR]: 		java.base@21.0.2/java.util.HashMap.put(HashMap.java:610)
+[18:22:45 ERROR]: 		dev.chatguard.filter.WordFilter.rebuildIndex(WordFilter.java:112)
+[18:22:45 ERROR]: 		dev.chatguard.listeners.ChatListener.onChat(ChatListener.java:40)
+[18:22:45 ERROR]: 		org.bukkit.plugin.java.JavaPluginLoader$1.execute(JavaPluginLoader.java:306)
+[18:22:45 ERROR]: 		org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:70)
+[18:22:45 ERROR]: 		net.minecraft.server.MinecraftServer.b(MinecraftServer.java:1288)
+[18:22:45 ERROR]: ------------------------------
+[18:22:46 INFO]: Stopping server
